@@ -1,0 +1,2 @@
+class BabyLog < ApplicationRecord
+end
